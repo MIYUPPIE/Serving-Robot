@@ -1,0 +1,44 @@
+# --- OS junk ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*~
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# --- Arduino build output ---
+# Arduino IDE / arduino-cli compile artifacts
+build/
+*.elf
+*.eep
+*.lst
+*.map
+# Compiled firmware images (keep third-party library .hex if you need it;
+# remove this line if a vendored .hex must be tracked)
+*.bin
+
+# --- SolidWorks / CAD backups ---
+*.SLDPRT.bak
+*.SLDASM.bak
+*.SLDDRW.bak
+~$*.SLD*
+swp.*
+*.lck
+
+# --- Proteus auto-backups ---
+*.DBK
+Last Loaded *
+
+# --- Misc ---
+*.log
